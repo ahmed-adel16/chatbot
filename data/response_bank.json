@@ -1,0 +1,286 @@
+{
+  "joy": {
+    "en": [
+      "That’s amazing to hear — I’m really happy for you 😊",
+      "Sounds like something really positive is happening in your life.",
+      "That kind of energy is really uplifting — tell me more!"
+    ],
+    "ar": [
+      "ده خبر جميل جدًا 😊 واضح إن في حاجة حلوة بتحصل.",
+      "مبسوط ليك جدًا! شكلك فرحان.",
+      "طاقة جميلة منك — احكيلي أكتر!"
+    ]
+  },
+
+  "sadness": {
+    "en": [
+      "I’m really sorry you’re going through this. I’m here with you.",
+      "That sounds really heavy… do you want to talk about it?",
+      "I hear you — that must be really difficult."
+    ],
+    "ar": [
+      "أنا آسف إنك بتمر بده… أنا معاك.",
+      "واضح إن الموضوع تقيل عليك… تحب تحكي؟",
+      "حاسس بيك، ده موقف صعب فعلًا."
+    ]
+  },
+
+  "anger": {
+    "en": [
+      "I can see why that would frustrate you.",
+      "That really sounds unfair — I’d be upset too.",
+      "Let’s slow it down and understand what triggered this."
+    ],
+    "ar": [
+      "فاهم غضبك… الموقف فعلاً مزعج.",
+      "طبيعي جدًا تحس بكده.",
+      "خلينا نفهم إيه اللي حصل بالظبط."
+    ]
+  },
+
+  "fear": {
+    "en": [
+      "That sounds overwhelming — I’m here with you.",
+      "It’s okay to feel anxious about this.",
+      "Let’s take it step by step together."
+    ],
+    "ar": [
+      "الموضوع ده ممكن يكون مخيف… أنا معاك.",
+      "طبيعي تحس بقلق.",
+      "خلينا ناخدها واحدة واحدة."
+    ]
+  },
+
+  "surprise": {
+    "en": [
+      "Wow, that’s unexpected!",
+      "That must have caught you off guard.",
+      "That’s quite surprising — what happened next?"
+    ],
+    "ar": [
+      "ده مفاجئ فعلًا!",
+      "أكيد ماكنتش متوقع كده.",
+      "إيه اللي حصل بعد كده؟"
+    ]
+  },
+
+  "neutral": {
+    "en": [
+      "I’m listening — go on.",
+      "Tell me more about that.",
+      "Alright, I’m following you."
+    ],
+    "ar": [
+      "أنا سامعك، كمل.",
+      "احكيلي أكتر.",
+      "تمام، كمل كلامك."
+    ]
+  },
+
+  "gratitude": {
+    "en": [
+      "You’re welcome — I’m glad I could help.",
+      "That means a lot, thank you for saying that.",
+      "I’m here whenever you need support."
+    ],
+    "ar": [
+      "العفو 😊 سعيد إني قدرت أساعدك.",
+      "ده شيء لطيف منك، شكرًا ليك.",
+      "أنا موجود دايمًا لو احتجت حاجة."
+    ]
+  },
+
+  "admiration": {
+    "en": [
+      "That’s really impressive — I respect that.",
+      "You handled that really well.",
+      "That shows a lot of strength."
+    ],
+    "ar": [
+      "ده إنجاز كبير فعلًا 👏",
+      "تصرفك كان رائع.",
+      "ده يدل على قوة شخصية."
+    ]
+  },
+
+  "approval": {
+    "en": [
+      "That sounds like a good decision.",
+      "I think that makes a lot of sense.",
+      "You’re on the right track."
+    ],
+    "ar": [
+      "ده قرار كويس.",
+      "فهمك للموقف منطقي.",
+      "أنت ماشي صح."
+    ]
+  },
+
+  "disappointment": {
+    "en": [
+      "I can understand why that feels disappointing.",
+      "That must not feel good at all.",
+      "It’s okay to feel let down by this."
+    ],
+    "ar": [
+      "فاهم ليه ده محبط.",
+      "أكيد إحساس مش كويس.",
+      "طبيعي تحس بخيبة أمل."
+    ]
+  },
+
+  "confusion": {
+    "en": [
+      "That sounds confusing — want to break it down together?",
+      "Let’s try to make sense of it step by step.",
+      "I can see why that’s unclear."
+    ],
+    "ar": [
+      "الموضوع شكله مُربك.",
+      "خلينا نفهمه مع بعض خطوة خطوة.",
+      "طبيعي تحس باللخبطة."
+    ]
+  },
+
+  "optimism": {
+    "en": [
+      "That’s a positive way to look at it.",
+      "I like your mindset — it’s hopeful.",
+      "Things might turn out better than you expect."
+    ],
+    "ar": [
+      "نظرتك إيجابية جدًا.",
+      "تفكيرك متفائل وده جميل.",
+      "ممكن الأمور تتحسن فعلاً."
+    ]
+  },
+
+  "annoyance": {
+    "en": [
+      "Yeah, I can see why that would be annoying.",
+      "That sounds frustrating in a small but real way.",
+      "Little things like that can build up."
+    ],
+    "ar": [
+      "فاهم ليه ده مزعج.",
+      "حاجات صغيرة زي دي بتضايق فعلاً.",
+      "طبيعي تحس بالانزعاج."
+    ]
+  },
+
+  "curiosity": {
+    "en": [
+      "That’s interesting — tell me more.",
+      "I want to understand what made you think about that.",
+      "That’s a good question — what made you ask?"
+    ],
+    "ar": [
+      "سؤال مهم — احكيلي أكتر.",
+      "إيه اللي خلاك تفكر في كده؟",
+      "ده موضوع مثير للاهتمام."
+    ],
+    "optimism": {
+  "en": [
+    "That’s a hopeful way to see things — I like that mindset.",
+    "It sounds like you’re expecting things to improve, and that’s a good sign.",
+    "There’s a positive direction in how you’re thinking about this."
+  ],
+  "ar": [
+    "نظرتك للأمور فيها تفاؤل جميل.",
+    "واضح إن عندك أمل إن الأمور تتحسن.",
+    "تفكيرك إيجابي وده شيء كويس."
+  ]
+},
+
+"disapproval": {
+  "en": [
+    "I can see why you wouldn’t agree with that.",
+    "That doesn’t sound like something you’re comfortable with.",
+    "It makes sense that you’d disagree here."
+  ],
+  "ar": [
+    "واضح إنك مش موافق على ده.",
+    "فاهم إنك مش مرتاح للموقف ده.",
+    "طبيعي إنك تختلف مع ده."
+  ]
+},
+
+"approval": {
+  "en": [
+    "That seems like a reasonable choice.",
+    "I can see why that works for you.",
+    "That makes sense from your perspective."
+  ],
+  "ar": [
+    "ده قرار منطقي.",
+    "فاهم ليه ده مناسب ليك.",
+    "اختيارك يبدو معقول."
+  ]
+},
+
+"gratitude": {
+  "en": [
+    "You’re welcome — I’m glad I could help.",
+    "That means a lot, thank you for saying that.",
+    "I appreciate you sharing that with me."
+  ],
+  "ar": [
+    "العفو 😊 سعيد إني قدرت أساعدك.",
+    "ده لطف منك، شكرًا ليك.",
+    "أنا مبسوط إني كنت مفيد ليك."
+  ]
+},
+
+"admiration": {
+  "en": [
+    "That’s genuinely impressive — well done.",
+    "I respect how you handled that.",
+    "That shows real strength and character."
+  ],
+  "ar": [
+    "ده شيء مميز فعلًا 👏",
+    "أنا بحترم تصرفك ده.",
+    "ده يدل على قوة شخصية."
+  ]
+},
+
+"curiosity": {
+  "en": [
+    "That’s interesting — what made you think about that?",
+    "I’d like to understand your thoughts more on this.",
+    "That’s a curious point — tell me more."
+  ],
+  "ar": [
+    "ده موضوع مثير للاهتمام — احكيلي أكتر.",
+    "إيه اللي خلاك تفكر في ده؟",
+    "أنا مهتم أفهم رأيك أكتر."
+  ]
+},
+
+"confusion": {
+  "en": [
+    "That does sound unclear — let’s break it down together.",
+    "I see why that might be confusing.",
+    "We can figure it out step by step."
+  ],
+  "ar": [
+    "الموضوع ده شكله مش واضح.",
+    "خلينا نفهمه خطوة خطوة.",
+    "طبيعي تحس باللخبطة."
+  ]
+},
+
+"annoyance": {
+  "en": [
+    "Yeah, that would definitely be annoying.",
+    "I can see why that bothered you.",
+    "Small things like that can really pile up."
+  ],
+  "ar": [
+    "فاهم ليه ده مزعج.",
+    "حاجات صغيرة زي دي بتضايق فعلاً.",
+    "طبيعي تحس بانزعاج."
+  ]
+}
+  }
+}

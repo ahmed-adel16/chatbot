@@ -1,0 +1,77 @@
+1)    Fake News Detection in Arabic 
+
+Classify news as fake or real. 
+
+Requirements: 
+
+Dataset  
+Clean text  
+Convert text to numbers  
+Classifier 
+Train/test split  
+Accuracy score  
+Input box to test new news 
+ 
+
+2)    Student Performance Prediction 
+
+Predict whether a student will pass or fail. 
+
+Requirements: 
+
+Dataset   
+Handle missing values  
+Classifier 
+Evaluate accuracy  
+Predict result for new student  
+3)    Email Spam Detection 
+
+Requirements: 
+
+Dataset 
+Text preprocessing  
+Convert text to numbers  
+Classifier 
+Evaluate (accuracy, precision, recall)  
+Predict new email  
+4)    House Price Prediction 
+
+Requirements: 
+
+Dataset  
+Data preprocessing  
+Handle missing values  
+Classifier 
+Evaluate  
+Predict new house price  
+5)    Mental Health Chatbot 
+
+A chatbot that provides emotional support by: 
+
+Understanding user feelings  
+Responding with supportive messages  
+Suggesting simple coping strategies  
+6)    Medical Assistant 
+
+A chatbot that helps users: 
+Understand their symptoms  
+Suggest a possible disease  
+Provide basic medical advice  
+ Bonus Features: 
+
+Support multiple languages  
+Add warning messages 
+Build UI using Streamlit 
+Deliverables: 
+
+Source Code 
+Report Must include: 
+Project Title  
+Objective  
+Dataset Description  
+Methodology  
+Model Used  
+Results  
+Challenges  
+Future Improvement 
+Project presentation  

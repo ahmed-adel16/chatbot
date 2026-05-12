@@ -1,0 +1,79 @@
+text,intent
+hello,greeting
+hi there,greeting
+good morning,greeting
+hey,greeting
+how are you,greeting
+good evening,greeting
+thanks for being here,greeting
+hello chatbot,greeting
+hi I need to talk,greeting
+hey there,greeting
+good afternoon,greeting
+nice to meet you,greeting
+I just came to say hi,greeting
+I wanted to greet you first,greeting
+bye,goodbye
+goodbye,goodbye
+see you later,goodbye
+talk to you later,goodbye
+I have to go now,goodbye
+thank you goodbye,goodbye
+bye for now,goodbye
+I am leaving now,goodbye
+talk soon,goodbye
+see you next time,goodbye
+thanks I have to go,goodbye
+that is all for today goodbye,goodbye
+I just need to vent,venting
+I want to talk about my day,venting
+Can I share what happened,venting
+I need to let this out,venting
+Everything feels too much and I need to talk,venting
+I want someone to listen,venting
+let me vent for a moment,venting
+I need to get this off my chest,venting
+Can I talk about something upsetting,venting
+I am overwhelmed and need to express it,venting
+I need a space to complain a little,venting
+I just want to explain how bad today was,venting
+listen while I let this out,venting
+I need help calming down,seeking_advice
+What should I do when I feel anxious,seeking_advice
+Can you suggest a coping strategy,seeking_advice
+How can I relax,seeking_advice
+Give me a way to manage stress,seeking_advice
+What can help me right now,seeking_advice
+How do I calm my nerves,seeking_advice
+What is one thing I can do to feel better,seeking_advice
+Can you help me manage this feeling,seeking_advice
+Give me a simple coping tip,seeking_advice
+What can I try when I am stressed,seeking_advice
+Please suggest a way to relax,seeking_advice
+I need practical advice right now,seeking_advice
+I need some encouragement,seeking_comfort
+Can you comfort me,seeking_comfort
+Please say something supportive,seeking_comfort
+I need reassurance,seeking_comfort
+Can you make me feel a little better,seeking_comfort
+Tell me something kind,seeking_comfort
+I want some emotional support,seeking_comfort
+Can you reassure me for a moment,seeking_comfort
+Please comfort me a little,seeking_comfort
+I need a kind message,seeking_comfort
+Can you encourage me,seeking_comfort
+Say something helpful and gentle,seeking_comfort
+I need support more than advice,seeking_comfort
+I feel stressed about exams,mental_health_query
+Why do I feel so anxious,mental_health_query
+I am feeling depressed lately,mental_health_query
+I keep having panic thoughts,mental_health_query
+What does stress do to the body,mental_health_query
+Why am I always overwhelmed,mental_health_query
+Is anxiety normal during exams,mental_health_query
+What are signs of stress,mental_health_query
+Why do I keep feeling nervous,mental_health_query
+Can stress affect sleep,mental_health_query
+What happens when someone is overwhelmed,mental_health_query
+How do sadness and stress feel different,mental_health_query
+Can you explain panic symptoms,mental_health_query
